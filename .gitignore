@@ -1,0 +1,16 @@
+.env
+.env*
+_pycache_/
+*.pyc 
+*.pyo
+*.pyd
+.venv/
+venv/
+.cache/
+.ipynb_checkpoints/
+# Data outputs
+outputs/
+#vscode
+.vscode/
+.DS_Store
+5m Sales Records.csv
